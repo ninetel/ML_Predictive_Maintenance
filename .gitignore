@@ -1,0 +1,7 @@
+__pycache__/
+venv/
+*.csv
+models/
+plots/
+*.dockerignore
+Dockerfile
